@@ -1,7 +1,7 @@
 # USB HID System Controller
 
 \<p align="center">
-&#x20; \<strong>Projeto de controle HID com Arduino e display OLED\</strong>
+ \<strong>Projeto de controle HID com Arduino e display OLED\</strong>
 \</p>
 
 ## Sobre o projeto
